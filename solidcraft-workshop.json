@@ -3,7 +3,7 @@
   "id": "digital-rain",
   "name": "Digital Rain",
   "kind": "plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "licence": "MIT",
   "min_app_version": "0.53.0",
   "summary": "A black and green theme with an animated falling-glyph background behind the model.",

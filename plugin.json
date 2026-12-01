@@ -1,7 +1,7 @@
 {
   "id": "digital-rain",
   "name": "Digital Rain",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A black and bright green theme, and an optional background of falling glyph columns with fading trails.",
   "capabilities": ["shaders@0.2", "themes@0.1"],
   "shaders": [
