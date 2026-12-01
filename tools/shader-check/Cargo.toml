@@ -1,0 +1,10 @@
+[package]
+name = "shader-check"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+naga = { version = "30", features = ["wgsl-in"] }
+
+[workspace]
